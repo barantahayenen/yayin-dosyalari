@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-11-29 09:32 TSİ
+Güncellendi: 2026-11-29 10:50 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -17,3 +17,4 @@ Güncellendi: 2026-11-29 09:32 TSİ
 | 2026-11-28 09:06 | sahabilim | gunun-maclari | GÜNÜN MAÇLARI #6 · Süper Lig + 5 büyük lig (28 Kas Cumartesi) | paylasildi | https://www.instagram.com/reel/DgRkpFxxB9C/ |
 | 2026-11-29 09:31 | sahabilim | mac | VİDEO 019 · Fenerbahçe–Erzurumspor | paylasildi | https://www.instagram.com/reel/DgUMU2GTCm1/ |
 | 2026-11-29 12:00 | sahabilim | gunun-maclari | GÜNÜN MAÇLARI #7 · 29 Kas | planlandi |  |
+| 2026-11-30 12:00 | sahabilim |  | GÜNÜN MAÇLARI #8 · 30 Kas | planlandi |  |
