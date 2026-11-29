@@ -19,3 +19,4 @@ Güncellendi: 2026-11-29 10:50 TSİ
 | 2026-11-29 12:00 | sahabilim | gunun-maclari | GÜNÜN MAÇLARI #7 · 29 Kas | planlandi |  |
 | 2026-11-30 09:00 | sahabilim |  | VİDEO 020 · Beşiktaş–Galatasaray | planlandi |  |
 | 2026-11-30 12:00 | sahabilim |  | GÜNÜN MAÇLARI #8 · 30 Kas | planlandi |  |
+| 2026-11-30 15:00 | sahabilim |  | VİDEO 021 · Göztepe–Trabzonspor | planlandi |  |
