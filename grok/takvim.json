@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-11-28 10:49 TSİ",
+ "guncellendi": "2026-11-29 09:32 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -159,12 +159,13 @@
    "hesap": "sahabilim",
    "tur": "mac",
    "baslik": "VİDEO 019 · Fenerbahçe–Erzurumspor",
-   "zaman_tsi": "2026-11-29 09:00",
-   "zaman_utc": "2026-11-29T06:00:00Z",
-   "durum": "planlandi",
-   "link": null,
-   "medya": null,
-   "not": "paylaşım Baran onayını bekliyor"
+   "zaman_tsi": "2026-11-29 09:31",
+   "zaman_utc": "2026-11-29T06:31:00Z",
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgUMU2GTCm1/",
+   "medya": "18346444759275931",
+   "not": "paylaşım Baran onayını bekliyor",
+   "paylasildi": "2026-11-29 09:32"
   },
   {
    "id": "sahabilim-gm-20261129",
