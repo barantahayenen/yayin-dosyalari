@@ -180,6 +180,20 @@
    "not": "paylaşım Baran onayını bekliyor"
   },
   {
+   "id": "sahabilim-020",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "VİDEO 020 · Beşiktaş–Galatasaray",
+   "zaman_tsi": "2026-11-30 09:00",
+   "zaman_utc": "2026-11-30T06:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor",
+   "mac_saati_tsi": "2026-11-30 21:00",
+   "mac_saati_utc": "2026-11-30T18:00:00Z"
+  },
+  {
    "id": "sahabilim-gm-2026-11-30",
    "hesap": "sahabilim",
    "tur": "",
