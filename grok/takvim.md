@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-11-30 10:49 TSİ
+Güncellendi: 2026-11-30 10:58 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -20,4 +20,4 @@ Güncellendi: 2026-11-30 10:49 TSİ
 | 2026-11-30 09:47 | sahabilim |  | VİDEO 020 · Beşiktaş–Galatasaray | paylasildi | https://www.instagram.com/reel/DgWy4aFBnWi/ |
 | 2026-11-30 12:00 | sahabilim |  | GÜNÜN MAÇLARI #8 · 30 Kas | planlandi |  |
 | 2026-11-30 15:00 | sahabilim |  | VİDEO 021 · Göztepe–Trabzonspor | planlandi |  |
-| 2026-12-01 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 1 Ara | planlandi |  |
+| 2026-12-01 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 1 Ara | iptal |  |
