@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-11-30 12:04 TSİ",
+ "guncellendi": "2026-11-30 15:05 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -213,14 +213,15 @@
    "hesap": "sahabilim",
    "tur": "",
    "baslik": "VİDEO 021 · Göztepe–Trabzonspor",
-   "zaman_tsi": "2026-11-30 15:00",
-   "zaman_utc": "2026-11-30T12:00:00Z",
-   "durum": "planlandi",
-   "link": null,
-   "medya": null,
+   "zaman_tsi": "2026-11-30 15:03",
+   "zaman_utc": "2026-11-30T12:03:00Z",
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgXXLlKOwG2/",
+   "medya": "17991811470089752",
    "not": "paylaşım Baran onayını bekliyor",
    "mac_saati_tsi": "2026-11-30 19:00",
-   "mac_saati_utc": "2026-11-30T16:00:00Z"
+   "mac_saati_utc": "2026-11-30T16:00:00Z",
+   "paylasildi": "2026-11-30 15:05"
   },
   {
    "id": "sahabilim-gm-2026-12-01",
