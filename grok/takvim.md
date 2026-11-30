@@ -21,3 +21,4 @@ Güncellendi: 2026-11-30 10:58 TSİ
 | 2026-11-30 12:00 | sahabilim |  | GÜNÜN MAÇLARI #8 · 30 Kas | planlandi |  |
 | 2026-11-30 15:00 | sahabilim |  | VİDEO 021 · Göztepe–Trabzonspor | planlandi |  |
 | 2026-12-01 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 1 Ara | iptal |  |
+| 2026-12-01 13:00 | sahabilim |  | VERİ DOSYASI #9 · Hakan millî takımda | planlandi |  |
