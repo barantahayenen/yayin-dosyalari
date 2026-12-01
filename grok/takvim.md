@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-11-30 15:05 TSİ
+Güncellendi: 2026-12-01 10:49 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -22,3 +22,4 @@ Güncellendi: 2026-11-30 15:05 TSİ
 | 2026-11-30 15:03 | sahabilim |  | VİDEO 021 · Göztepe–Trabzonspor | paylasildi | https://www.instagram.com/reel/DgXXLlKOwG2/ |
 | 2026-12-01 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 1 Ara | iptal |  |
 | 2026-12-01 13:00 | sahabilim |  | VERİ DOSYASI #9 · Hakan millî takımda | planlandi |  |
+| 2026-12-02 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 2 Ara | planlandi |  |
