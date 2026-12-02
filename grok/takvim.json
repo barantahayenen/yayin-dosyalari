@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-02 10:50 TSİ",
+ "guncellendi": "2026-12-02 11:00 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -266,10 +266,10 @@
    "baslik": "GÜNÜN MAÇLARI #10 · 3 Ara",
    "zaman_tsi": "2026-12-03 10:00",
    "zaman_utc": "2026-12-03T07:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
-   "not": "paylaşım Baran onayını bekliyor; maç sayısı teyit ediliyor"
+   "not": "3 Ara'da kapsamda tek maç (Tottenham–Fulham, tarih çelişkili)"
   }
  ]
 }
