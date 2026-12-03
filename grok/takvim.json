@@ -284,6 +284,18 @@
    "not": "paylaşım Baran onayını bekliyor",
    "mac_saati_tsi": "2026-12-04 20:00",
    "mac_saati_utc": "2026-12-04T17:00:00Z"
+  },
+  {
+   "id": "sahabilim-gm-2026-12-04",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "GÜNÜN MAÇLARI #10 · 4 Ara",
+   "zaman_tsi": "2026-12-04 13:00",
+   "zaman_utc": "2026-12-04T10:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor; kapsam ≤2 ise iptal"
   }
  ]
 }
