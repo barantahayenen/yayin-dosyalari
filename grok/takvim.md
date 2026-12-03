@@ -22,7 +22,7 @@ Güncellendi: 2026-12-03 10:49 TSİ
 | 2026-11-30 15:03 | sahabilim |  | VİDEO 021 · Göztepe–Trabzonspor | paylasildi | https://www.instagram.com/reel/DgXXLlKOwG2/ |
 | 2026-12-01 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 1 Ara | iptal |  |
 | 2026-12-01 13:00 | sahabilim |  | VERİ DOSYASI #9 · Hakan millî takımda | planlandi |  |
-| 2026-12-02 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 2 Ara | planlandi |  |
+| 2026-12-02 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 2 Ara | iptal |  |
 | 2026-12-03 10:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 3 Ara | iptal |  |
 | 2026-12-04 09:00 | sahabilim |  | 022 · Galatasaray–Rizespor | planlandi |  |
 | 2026-12-04 13:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 4 Ara | planlandi |  |
