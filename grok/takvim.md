@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-02 11:00 TSİ
+Güncellendi: 2026-12-03 10:49 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -24,3 +24,4 @@ Güncellendi: 2026-12-02 11:00 TSİ
 | 2026-12-01 13:00 | sahabilim |  | VERİ DOSYASI #9 · Hakan millî takımda | planlandi |  |
 | 2026-12-02 10:00 | sahabilim |  | GÜNÜN MAÇLARI #9 · 2 Ara | planlandi |  |
 | 2026-12-03 10:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 3 Ara | iptal |  |
+| 2026-12-04 09:00 | sahabilim |  | 022 · Galatasaray–Rizespor | planlandi |  |
