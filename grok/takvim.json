@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-04 10:48 TSİ",
+ "guncellendi": "2026-12-04 16:49 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -272,20 +272,6 @@
    "not": "3 Ara'da kapsamda tek maç (Tottenham–Fulham, tarih çelişkili)"
   },
   {
-   "id": "sahabilim-022",
-   "hesap": "sahabilim",
-   "tur": "",
-   "baslik": "022 · Galatasaray–Rizespor",
-   "zaman_tsi": "2026-12-04 09:00",
-   "zaman_utc": "2026-12-04T06:00:00Z",
-   "durum": "planlandi",
-   "link": null,
-   "medya": null,
-   "not": "paylaşım Baran onayını bekliyor",
-   "mac_saati_tsi": "2026-12-04 20:00",
-   "mac_saati_utc": "2026-12-04T17:00:00Z"
-  },
-  {
    "id": "sahabilim-gm-2026-12-04",
    "hesap": "sahabilim",
    "tur": "",
@@ -296,6 +282,21 @@
    "link": null,
    "medya": null,
    "not": "paylaşım Baran onayını bekliyor; kapsam ≤2 ise iptal"
+  },
+  {
+   "id": "sahabilim-022",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "022 · Galatasaray–Rizespor",
+   "zaman_tsi": "2026-12-04 16:47",
+   "zaman_utc": "2026-12-04T13:47:00Z",
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/Dgh2DarvafV/",
+   "medya": "18128494312713374",
+   "not": "paylaşım Baran onayını bekliyor",
+   "mac_saati_tsi": "2026-12-04 20:00",
+   "mac_saati_utc": "2026-12-04T17:00:00Z",
+   "paylasildi": "2026-12-04 16:49"
   },
   {
    "id": "sahabilim-023",
