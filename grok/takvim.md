@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-03 10:49 TSİ
+Güncellendi: 2026-12-04 10:48 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -26,3 +26,4 @@ Güncellendi: 2026-12-03 10:49 TSİ
 | 2026-12-03 10:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 3 Ara | iptal |  |
 | 2026-12-04 09:00 | sahabilim |  | 022 · Galatasaray–Rizespor | planlandi |  |
 | 2026-12-04 13:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 4 Ara | planlandi |  |
+| 2026-12-05 09:00 | sahabilim |  | 023 · Başakşehir–Fenerbahçe | planlandi |  |
