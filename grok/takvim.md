@@ -27,3 +27,4 @@ Güncellendi: 2026-12-04 10:48 TSİ
 | 2026-12-04 09:00 | sahabilim |  | 022 · Galatasaray–Rizespor | planlandi |  |
 | 2026-12-04 13:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 4 Ara | planlandi |  |
 | 2026-12-05 09:00 | sahabilim |  | 023 · Başakşehir–Fenerbahçe | planlandi |  |
+| 2026-12-05 13:00 | sahabilim |  | GÜNÜN MAÇLARI #11 · 5 Ara | planlandi |  |
