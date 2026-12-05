@@ -29,4 +29,5 @@ Güncellendi: 2026-12-05 10:48 TSİ
 | 2026-12-05 09:00 | sahabilim |  | 023 · Başakşehir–Fenerbahçe | planlandi |  |
 | 2026-12-05 13:00 | sahabilim |  | GÜNÜN MAÇLARI #11 · 5 Ara | planlandi |  |
 | 2026-12-06 09:00 | sahabilim |  | 024 · Beşiktaş–Samsunspor | planlandi |  |
+| 2026-12-06 12:00 | sahabilim |  | GÜNÜN MAÇLARI #12 · 6 Ara | planlandi |  |
 | 2026-12-06 15:00 | sahabilim |  | 025 · Trabzonspor–Çorum | planlandi |  |

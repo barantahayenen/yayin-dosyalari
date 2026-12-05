@@ -339,6 +339,18 @@
    "mac_saati_utc": "2026-12-06T13:00:00Z"
   },
   {
+   "id": "sahabilim-gm-2026-12-06",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "GÜNÜN MAÇLARI #12 · 6 Ara",
+   "zaman_tsi": "2026-12-06 12:00",
+   "zaman_utc": "2026-12-06T09:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor"
+  },
+  {
    "id": "sahabilim-025",
    "hesap": "sahabilim",
    "tur": "",
