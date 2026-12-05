@@ -323,6 +323,20 @@
    "link": null,
    "medya": null,
    "not": "paylaşım Baran onayını bekliyor"
+  },
+  {
+   "id": "sahabilim-024",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "024 · Beşiktaş–Samsunspor",
+   "zaman_tsi": "2026-12-06 09:00",
+   "zaman_utc": "2026-12-06T06:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor",
+   "mac_saati_tsi": "2026-12-06 16:00",
+   "mac_saati_utc": "2026-12-06T13:00:00Z"
   }
  ]
 }
