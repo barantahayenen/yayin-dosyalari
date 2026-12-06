@@ -4545,5 +4545,1250 @@
   "dogru": null,
   "hesap": "@onikinnciadam",
   "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-06/2026-12-06_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-07_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "Arsenal'in en iyi golcüsü hangisi?",
+  "secenekler": [
+   "Henry",
+   "Van Persie"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-07_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "Millî takımın en iyi orta sahası hangisi?",
+  "secenekler": [
+   "Kökçü",
+   "Gündoğan"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-07_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-07_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "Barça'nın kalbi hangisiydi?",
+  "secenekler": [
+   "Iniesta",
+   "Xavi"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-07_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Tevez",
+   "Agüero"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-07_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Carrick",
+   "Scholes"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-07_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Galácticos'un en iyisi hangisi?",
+  "secenekler": [
+   "Zidane",
+   "Figo"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-07_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Millî takımın en iyi sağ beki hangisi?",
+  "secenekler": [
+   "Gönül",
+   "Çelik"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-07_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "Suárez Arsenal'de de efsane olur muydu?",
+  "secenekler": [
+   "Olurdu",
+   "Barça doğruydu"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-07_onikinciadam_1.png",
+  "cikartma": "emoji",
+  "soru": "Bu galibiyete puanın?",
+  "secenekler": [
+   "🦅"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-07_onikinciadam_2.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🦅"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-07",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-07_onikinciadam_3.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi kanat?",
+  "secenekler": [
+   "Quaresma",
+   "Černý"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-07/2026-12-07_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-08_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "İtalya'nın en iyi stoperi hangisi?",
+  "secenekler": [
+   "Cannavaro",
+   "Nesta"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-08_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha zarif 10 numaraydı?",
+  "secenekler": [
+   "Rui Costa",
+   "Riquelme"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-08_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-08_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "Milan'ın en iyi orta sahası hangisi?",
+  "secenekler": [
+   "Seedorf",
+   "Pirlo"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-08_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Kompany",
+   "Hummels"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-08_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Forlán",
+   "Suárez"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-08_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Fransa'nın en iyi golcüsü hangisi?",
+  "secenekler": [
+   "Henry",
+   "Trezeguet"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-08_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi defans oyuncusuydu?",
+  "secenekler": [
+   "Nesta",
+   "Thuram"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-08_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Essien",
+   "Makélélé"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-08_onikinciadam_1.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🦅"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-08_onikinciadam_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi forvetti?",
+  "secenekler": [
+   "Kahveci",
+   "Dursun"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-08",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-08_onikinciadam_3.png",
+  "cikartma": "soru",
+  "soru": "Leverkusen maçında ilk 11 ne olsun?",
+  "secenekler": [],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-08/2026-12-08_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-09_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "Real Madrid'in en iyisi hangisi?",
+  "secenekler": [
+   "Mbappé",
+   "Vinícius"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-09_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "Almanya'nın en iyi orta sahası hangisi?",
+  "secenekler": [
+   "Schweinsteiger",
+   "Kroos"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-09_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-09_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "Real Madrid'in en iyi stoperi hangisi?",
+  "secenekler": [
+   "Hierro",
+   "Ramos"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-09_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Gattuso",
+   "Makélélé"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-09_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Juninho",
+   "Pirlo"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-09_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Almanya'nın en iyi genç yıldızı hangisi?",
+  "secenekler": [
+   "Musiala",
+   "Wirtz"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-09_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Real Madrid orta sahasında hangisi?",
+  "secenekler": [
+   "Bellingham",
+   "Kroos"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-09_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Müller",
+   "Lewandowski"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-09_onikinciadam_1.png",
+  "cikartma": "anket",
+  "soru": "Tarihimizin en iyi forveti kim?",
+  "secenekler": [
+   "Nihat",
+   "İlhan",
+   "Cenk Tosun",
+   "Aboubakar"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-09_onikinciadam_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi 10 numaraydı?",
+  "secenekler": [
+   "Yalçın",
+   "Rafa Silva"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-09",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-09_onikinciadam_3.png",
+  "cikartma": "soru",
+  "soru": "Leverkusen–Beşiktaş kaç kaç biter?",
+  "secenekler": [],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-09/2026-12-09_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-10_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "Liverpool'un en iyi orta sahası hangisi?",
+  "secenekler": [
+   "Gerrard",
+   "Alonso"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-10_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi orta sahaydı?",
+  "secenekler": [
+   "Altıntop",
+   "Şahin"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-10_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-10_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "Premier Lig'in en iyi kalecisi hangisi?",
+  "secenekler": [
+   "Lehmann",
+   "Schmeichel"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-10_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Carragher",
+   "Vidić"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-10_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "Kutu İçi̇ Golcü rolü en çok kime yakışır?",
+  "secenekler": [
+   "Van Nistelrooy",
+   "Klose",
+   "Lewandowski",
+   "Haaland"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-10_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Tüm zamanların en iyisi hangisi?",
+  "secenekler": [
+   "Ronaldo",
+   "Messi"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-10_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Galatasaray'ın en iyi kanadı hangisi?",
+  "secenekler": [
+   "Alper Yılmaz",
+   "Akgün"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-10_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Drogba",
+   "Lampard"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-10_onikinciadam_1.png",
+  "cikartma": "anket",
+  "soru": "Bu akşam kim kazanır?",
+  "secenekler": [
+   "Beşiktaş",
+   "Berabere",
+   "Leverkusen"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-10_onikinciadam_2.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🦅"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-10",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-10_onikinciadam_3.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi orta sahaydı?",
+  "secenekler": [
+   "Hutchinson",
+   "Talisca"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-10/2026-12-10_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-11_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "Portekiz'in en iyi kanadı hangisi?",
+  "secenekler": [
+   "Figo",
+   "Ronaldo"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-11_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi stoperdi?",
+  "secenekler": [
+   "Puyol",
+   "Ferdinand"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-11_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-11_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "Real Madrid'in en iyi 10 numarası hangisi?",
+  "secenekler": [
+   "Isco",
+   "Rodríguez"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-11_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Vieri",
+   "Batistuta"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-11_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Davids",
+   "Keane"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-11_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Geleceğin yıldızı hangisi?",
+  "secenekler": [
+   "Güler",
+   "Yamal"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-11_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha savaşçıydı?",
+  "secenekler": [
+   "Gattuso",
+   "Nedvěd"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-11_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Eto'o",
+   "Milito"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-11_onikinciadam_1.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🦅"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-11_onikinciadam_2.png",
+  "cikartma": "anket",
+  "soru": "En unutulmaz Avrupa gecesi hangisi?",
+  "secenekler": [
+   "Leipzig 2017",
+   "Tottenham 2014",
+   "Marsilya 2007",
+   "Benfica 2016"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-11",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-11_onikinciadam_3.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi golcüydü?",
+  "secenekler": [
+   "Nobre",
+   "Aboubakar"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-11/2026-12-11_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-12_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi golcüydü?",
+  "secenekler": [
+   "Shevchenko",
+   "Crespo"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-12_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "Chelsea'nin en iyi orta sahası hangisi?",
+  "secenekler": [
+   "Lampard",
+   "Ballack"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-12_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-12_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "City'nin en iyi golcüsü hangisi?",
+  "secenekler": [
+   "Agüero",
+   "Haaland"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-12_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Sneijder",
+   "Iniesta"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-12_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Ronaldinho",
+   "Zidane"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-12_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Bayern'in en iyi kalecisi hangisi?",
+  "secenekler": [
+   "Neuer",
+   "Kahn"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-12_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha çok yönlü?",
+  "secenekler": [
+   "Kadıoğlu",
+   "Altıntop"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-12_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Vidal",
+   "Nainggolan"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-12_onikinciadam_1.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🦅"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-12_onikinciadam_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi golcüydü?",
+  "secenekler": [
+   "Tosun",
+   "Kahveci"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-12",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-12_onikinciadam_3.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha çok heyecan verdi?",
+  "secenekler": [
+   "Amokachi",
+   "Quaresma"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-12/2026-12-12_onikinciadam_3.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "sahabilim",
+  "sira": 1,
+  "dosya": "2026-12-13_sahabilim_1.png",
+  "cikartma": "anket",
+  "soru": "United'ın en iyi kanadı hangisi?",
+  "secenekler": [
+   "Beckham",
+   "Giggs"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_sahabilim_1.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "sahabilim",
+  "sira": 2,
+  "dosya": "2026-12-13_sahabilim_2.png",
+  "cikartma": "anket",
+  "soru": "2000'lerin en iyi kalecisi hangisi?",
+  "secenekler": [
+   "Buffon",
+   "Kahn"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_sahabilim_2.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "sahabilim",
+  "sira": 3,
+  "dosya": "2026-12-13_sahabilim_3.png",
+  "cikartma": "emoji",
+  "soru": "Bu maçı hatırlıyor musun?",
+  "secenekler": [
+   "🔥"
+  ],
+  "dogru": null,
+  "hesap": "@sahabilim",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_sahabilim_3.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "vexspor",
+  "sira": 1,
+  "dosya": "2026-12-13_vexspor_1.png",
+  "cikartma": "anket",
+  "soru": "Chelsea'nin en iyi kalecisi hangisi?",
+  "secenekler": [
+   "Čech",
+   "Courtois"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_vexspor_1.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "vexspor",
+  "sira": 2,
+  "dosya": "2026-12-13_vexspor_2.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Klose",
+   "Müller"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_vexspor_2.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "vexspor",
+  "sira": 3,
+  "dosya": "2026-12-13_vexspor_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Hazard",
+   "Drogba"
+  ],
+  "dogru": null,
+  "hesap": "@vexspor",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_vexspor_3.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 1,
+  "dosya": "2026-12-13_yaolsaydifutbol_1.png",
+  "cikartma": "anket",
+  "soru": "Barça'nın en büyük sihirbazı hangisi?",
+  "secenekler": [
+   "Ronaldinho",
+   "Messi"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_yaolsaydifutbol_1.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 2,
+  "dosya": "2026-12-13_yaolsaydifutbol_2.png",
+  "cikartma": "anket",
+  "soru": "Millî takımın en yaratıcısı hangisi?",
+  "secenekler": [
+   "Aktürkoğlu",
+   "Güler"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_yaolsaydifutbol_2.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "yaolsaydifutbol",
+  "sira": 3,
+  "dosya": "2026-12-13_yaolsaydifutbol_3.png",
+  "cikartma": "anket",
+  "soru": "En iyi hâli kimin daha iyiydi?",
+  "secenekler": [
+   "Modrić",
+   "Rakitić"
+  ],
+  "dogru": null,
+  "hesap": "@yaolsaydifutbol",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_yaolsaydifutbol_3.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "onikinciadam",
+  "sira": 1,
+  "dosya": "2026-12-13_onikinciadam_1.png",
+  "cikartma": "soru",
+  "soru": "Kaç kaç biter?",
+  "secenekler": [],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_onikinciadam_1.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "onikinciadam",
+  "sira": 2,
+  "dosya": "2026-12-13_onikinciadam_2.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha iyi forvetti?",
+  "secenekler": [
+   "Dursun",
+   "Tosun"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_onikinciadam_2.png"
+ },
+ {
+  "gun": "2026-12-13",
+  "sayfa": "onikinciadam",
+  "sira": 3,
+  "dosya": "2026-12-13_onikinciadam_3.png",
+  "cikartma": "anket",
+  "soru": "Hangisi daha yetenekliydi?",
+  "secenekler": [
+   "Guti",
+   "Talisca"
+  ],
+  "dogru": null,
+  "hesap": "@onikinnciadam",
+  "gorsel": "https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-13/2026-12-13_onikinciadam_3.png"
  }
 ]
