@@ -32,3 +32,4 @@ Güncellendi: 2026-12-07 10:50 TSİ
 | 2026-12-06 12:00 | sahabilim |  | GÜNÜN MAÇLARI #12 · 6 Ara | iptal |  |
 | 2026-12-06 15:00 | sahabilim |  | 025 · Trabzonspor–Çorum | iptal |  |
 | 2026-12-08 09:00 | sahabilim |  | 026 · AEK–Galatasaray (ŞL) | planlandi |  |
+| 2026-12-08 13:00 | sahabilim |  | GÜNÜN MAÇLARI #13 · 8 Ara (ŞL) | planlandi |  |
