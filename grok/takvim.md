@@ -30,4 +30,4 @@ Güncellendi: 2026-12-07 08:31 TSİ
 | 2026-12-05 13:00 | sahabilim |  | GÜNÜN MAÇLARI #11 · 5 Ara | iptal |  |
 | 2026-12-06 09:00 | sahabilim |  | 024 · Beşiktaş–Samsunspor | iptal |  |
 | 2026-12-06 12:00 | sahabilim |  | GÜNÜN MAÇLARI #12 · 6 Ara | iptal |  |
-| 2026-12-06 15:00 | sahabilim |  | 025 · Trabzonspor–Çorum | planlandi |  |
+| 2026-12-06 15:00 | sahabilim |  | 025 · Trabzonspor–Çorum | iptal |  |
