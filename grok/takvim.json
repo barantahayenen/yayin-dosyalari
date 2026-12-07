@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-05 10:48 TSİ",
+ "guncellendi": "2026-12-07 08:31 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -305,7 +305,7 @@
    "baslik": "023 · Başakşehir–Fenerbahçe",
    "zaman_tsi": "2026-12-05 09:00",
    "zaman_utc": "2026-12-05T06:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
    "not": "paylaşım Baran onayını bekliyor",
