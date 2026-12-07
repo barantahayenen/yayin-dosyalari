@@ -27,7 +27,7 @@ Güncellendi: 2026-12-07 08:31 TSİ
 | 2026-12-04 13:00 | sahabilim |  | GÜNÜN MAÇLARI #10 · 4 Ara | iptal |  |
 | 2026-12-04 16:47 | sahabilim |  | 022 · Galatasaray–Rizespor | paylasildi | https://www.instagram.com/reel/Dgh2DarvafV/ |
 | 2026-12-05 09:00 | sahabilim |  | 023 · Başakşehir–Fenerbahçe | iptal |  |
-| 2026-12-05 13:00 | sahabilim |  | GÜNÜN MAÇLARI #11 · 5 Ara | planlandi |  |
+| 2026-12-05 13:00 | sahabilim |  | GÜNÜN MAÇLARI #11 · 5 Ara | iptal |  |
 | 2026-12-06 09:00 | sahabilim |  | 024 · Beşiktaş–Samsunspor | planlandi |  |
 | 2026-12-06 12:00 | sahabilim |  | GÜNÜN MAÇLARI #12 · 6 Ara | planlandi |  |
 | 2026-12-06 15:00 | sahabilim |  | 025 · Trabzonspor–Çorum | planlandi |  |
