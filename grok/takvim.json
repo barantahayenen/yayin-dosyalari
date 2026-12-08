@@ -404,6 +404,18 @@
    "not": "paylaşım Baran onayını bekliyor",
    "mac_saati_tsi": "2026-12-09 23:00",
    "mac_saati_utc": "2026-12-09T20:00:00Z"
+  },
+  {
+   "id": "sahabilim-gm-2026-12-09",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "GÜNÜN MAÇLARI #14 · 9 Ara (ŞL)",
+   "zaman_tsi": "2026-12-09 13:00",
+   "zaman_utc": "2026-12-09T10:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor"
   }
  ]
 }
