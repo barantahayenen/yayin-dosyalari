@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-08 10:48 TSİ
+Güncellendi: 2026-12-08 13:02 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -32,6 +32,6 @@ Güncellendi: 2026-12-08 10:48 TSİ
 | 2026-12-06 12:00 | sahabilim |  | GÜNÜN MAÇLARI #12 · 6 Ara | iptal |  |
 | 2026-12-06 15:00 | sahabilim |  | 025 · Trabzonspor–Çorum | iptal |  |
 | 2026-12-08 09:47 | sahabilim |  | 026 · AEK–Galatasaray (ŞL) | paylasildi | https://www.instagram.com/reel/DgrZOt5Br0n/ |
-| 2026-12-08 13:00 | sahabilim |  | GÜNÜN MAÇLARI #13 · 8 Ara (ŞL) | planlandi |  |
+| 2026-12-08 13:00 | sahabilim |  | GÜNÜN MAÇLARI #13 · 8 Ara (ŞL) | paylasildi | https://www.instagram.com/reel/DgrveAZh0NG/ |
 | 2026-12-09 09:00 | sahabilim |  | 027 · LASK–Fenerbahçe (ŞL) | planlandi |  |
 | 2026-12-09 13:00 | sahabilim |  | GÜNÜN MAÇLARI #14 · 9 Ara (ŞL) | planlandi |  |
