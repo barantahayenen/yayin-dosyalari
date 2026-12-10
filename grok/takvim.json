@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-10 01:16 TSİ",
+ "guncellendi": "2026-12-10 10:34 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -424,14 +424,15 @@
    "hesap": "sahabilim",
    "tur": "",
    "baslik": "028 · Trabzonspor–Jablonec (KL)",
-   "zaman_tsi": "2026-12-10 09:00",
-   "zaman_utc": "2026-12-10T06:00:00Z",
-   "durum": "planlandi",
-   "link": null,
-   "medya": null,
+   "zaman_tsi": "2026-12-10 10:33",
+   "zaman_utc": "2026-12-10T07:33:00Z",
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgwoJVYPbRo/",
+   "medya": "18035279495687312",
    "not": "paylaşım Baran onayını bekliyor",
    "mac_saati_tsi": "2026-12-10 20:45",
-   "mac_saati_utc": "2026-12-10T17:45:00Z"
+   "mac_saati_utc": "2026-12-10T17:45:00Z",
+   "paylasildi": "2026-12-10 10:34"
   },
   {
    "id": "sahabilim-gm-2026-12-10",
