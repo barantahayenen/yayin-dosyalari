@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-10 10:47 TSİ",
+ "guncellendi": "2026-12-10 12:02 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -439,12 +439,13 @@
    "hesap": "sahabilim",
    "tur": "",
    "baslik": "GÜNÜN MAÇLARI #15 · 10 Ara (AL+KL)",
-   "zaman_tsi": "2026-12-10 12:00",
-   "zaman_utc": "2026-12-10T09:00:00Z",
-   "durum": "planlandi",
-   "link": null,
-   "medya": null,
-   "not": "paylaşım Baran onayını bekliyor"
+   "zaman_tsi": "2026-12-10 12:01",
+   "zaman_utc": "2026-12-10T09:01:00Z",
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgwyPOmhzBd/",
+   "medya": "18190566895423130",
+   "not": "paylaşım Baran onayını bekliyor",
+   "paylasildi": "2026-12-10 12:02"
   },
   {
    "id": "sahabilim-029",
