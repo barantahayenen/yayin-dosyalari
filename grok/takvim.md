@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-10 10:34 TSİ
+Güncellendi: 2026-12-10 10:47 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -38,3 +38,4 @@ Güncellendi: 2026-12-10 10:34 TSİ
 | 2026-12-10 10:33 | sahabilim |  | 028 · Trabzonspor–Jablonec (KL) | paylasildi | https://www.instagram.com/reel/DgwoJVYPbRo/ |
 | 2026-12-10 12:00 | sahabilim |  | GÜNÜN MAÇLARI #15 · 10 Ara (AL+KL) | planlandi |  |
 | 2026-12-10 15:00 | sahabilim |  | 029 · Leverkusen–Beşiktaş (AL) | planlandi |  |
+| 2026-12-11 10:00 | sahabilim |  | GÜNÜN MAÇLARI #16 · 11 Ara | planlandi |  |
