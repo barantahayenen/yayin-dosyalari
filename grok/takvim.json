@@ -487,6 +487,18 @@
    "not": "paylaşım Baran onayını bekliyor",
    "mac_saati_tsi": "2026-12-12 19:00",
    "mac_saati_utc": "2026-12-12T16:00:00Z"
+  },
+  {
+   "id": "sahabilim-gm-2026-12-12",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "GÜNÜN MAÇLARI #17 · 12 Ara",
+   "zaman_tsi": "2026-12-12 13:00",
+   "zaman_utc": "2026-12-12T10:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor"
   }
  ]
 }
