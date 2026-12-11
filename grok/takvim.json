@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-10 14:32 TSİ",
+ "guncellendi": "2026-12-11 10:52 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -473,6 +473,20 @@
    "link": null,
    "medya": null,
    "not": "paylaşım Baran onayını bekliyor"
+  },
+  {
+   "id": "sahabilim-030",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "030 · Eyüpspor–Galatasaray",
+   "zaman_tsi": "2026-12-12 09:00",
+   "zaman_utc": "2026-12-12T06:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor",
+   "mac_saati_tsi": "2026-12-12 19:00",
+   "mac_saati_utc": "2026-12-12T16:00:00Z"
   }
  ]
 }

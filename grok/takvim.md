@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-10 14:32 TSİ
+Güncellendi: 2026-12-11 10:52 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -39,3 +39,4 @@ Güncellendi: 2026-12-10 14:32 TSİ
 | 2026-12-10 12:01 | sahabilim |  | GÜNÜN MAÇLARI #15 · 10 Ara (AL+KL) | paylasildi | https://www.instagram.com/reel/DgwyPOmhzBd/ |
 | 2026-12-10 14:31 | sahabilim |  | 029 · Leverkusen–Beşiktaş (AL) | paylasildi | https://www.instagram.com/reel/DgxDTy0M2-C/ |
 | 2026-12-11 10:00 | sahabilim |  | GÜNÜN MAÇLARI #16 · 11 Ara | planlandi |  |
+| 2026-12-12 09:00 | sahabilim |  | 030 · Eyüpspor–Galatasaray | planlandi |  |
