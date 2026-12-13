@@ -40,6 +40,6 @@ Güncellendi: 2026-12-13 10:52 TSİ
 | 2026-12-10 14:31 | sahabilim |  | 029 · Leverkusen–Beşiktaş (AL) | paylasildi | https://www.instagram.com/reel/DgxDTy0M2-C/ |
 | 2026-12-11 10:00 | sahabilim |  | GÜNÜN MAÇLARI #16 · 11 Ara | iptal |  |
 | 2026-12-12 09:00 | sahabilim |  | 030 · Eyüpspor–Galatasaray | iptal |  |
-| 2026-12-12 13:00 | sahabilim |  | GÜNÜN MAÇLARI #17 · 12 Ara | planlandi |  |
+| 2026-12-12 13:00 | sahabilim |  | GÜNÜN MAÇLARI #17 · 12 Ara | iptal |  |
 | 2026-12-13 09:00 | sahabilim |  | 031 · DERBİ Fenerbahçe–Trabzonspor | planlandi |  |
 | 2026-12-13 13:00 | sahabilim |  | GÜNÜN MAÇLARI #18 · 13 Ara | planlandi |  |
