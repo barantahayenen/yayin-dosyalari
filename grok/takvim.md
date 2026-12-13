@@ -44,3 +44,4 @@ Güncellendi: 2026-12-13 10:52 TSİ
 | 2026-12-13 09:00 | sahabilim |  | 031 · DERBİ Fenerbahçe–Trabzonspor | planlandi |  |
 | 2026-12-13 13:00 | sahabilim |  | GÜNÜN MAÇLARI #18 · 13 Ara | planlandi |  |
 | 2026-12-14 09:00 | sahabilim |  | 032 · Gaziantep–Beşiktaş | planlandi |  |
+| 2026-12-14 13:00 | sahabilim |  | GÜNÜN MAÇLARI #19 · 14 Ara | planlandi |  |
