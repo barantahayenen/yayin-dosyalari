@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-13 10:52 TSİ
+Güncellendi: 2026-12-14 10:53 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Güncellendi: 2026-12-13 10:52 TSİ
 | 2026-12-11 10:00 | sahabilim |  | GÜNÜN MAÇLARI #16 · 11 Ara | iptal |  |
 | 2026-12-12 09:00 | sahabilim |  | 030 · Eyüpspor–Galatasaray | iptal |  |
 | 2026-12-12 13:00 | sahabilim |  | GÜNÜN MAÇLARI #17 · 12 Ara | iptal |  |
-| 2026-12-13 09:00 | sahabilim |  | 031 · DERBİ Fenerbahçe–Trabzonspor | planlandi |  |
+| 2026-12-13 09:00 | sahabilim |  | 031 · DERBİ Fenerbahçe–Trabzonspor | iptal |  |
 | 2026-12-13 13:00 | sahabilim |  | GÜNÜN MAÇLARI #18 · 13 Ara | planlandi |  |
 | 2026-12-14 09:00 | sahabilim |  | 032 · Gaziantep–Beşiktaş | planlandi |  |
 | 2026-12-14 13:00 | sahabilim |  | GÜNÜN MAÇLARI #19 · 14 Ara | planlandi |  |
