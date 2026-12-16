@@ -562,9 +562,9 @@
    "durum": "planlandi",
    "link": null,
    "medya": null,
-   "not": "paylaşım Baran onayını bekliyor; saat teyit (22.00/23.00)",
-   "mac_saati_tsi": "2026-12-17 22:00",
-   "mac_saati_utc": "2026-12-17T19:00:00Z"
+   "not": "HAZIR md5 02ef7b40; Baran onayı bekliyor; Salah kafileye girerse paylaşma",
+   "mac_saati_tsi": "2026-12-17 23:00",
+   "mac_saati_utc": "2026-12-17T20:00:00Z"
   }
  ]
 }
