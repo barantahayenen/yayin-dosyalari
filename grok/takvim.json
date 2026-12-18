@@ -579,6 +579,20 @@
    "not": "paylaşım Baran onayını bekliyor",
    "mac_saati_tsi": "2026-12-18 20:00",
    "mac_saati_utc": "2026-12-18T17:00:00Z"
+  },
+  {
+   "id": "sahabilim-035",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "035 · Galatasaray–Alanyaspor (ŞL 16. hafta)",
+   "zaman_tsi": "2026-12-19 09:00",
+   "zaman_utc": "2026-12-19T06:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor; saat TFF teyidi",
+   "mac_saati_tsi": "2026-12-19 19:00",
+   "mac_saati_utc": "2026-12-19T16:00:00Z"
   }
  ]
 }
