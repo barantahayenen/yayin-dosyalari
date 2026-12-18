@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-17 10:52 TSİ",
+ "guncellendi": "2026-12-18 10:52 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -559,7 +559,7 @@
    "baslik": "033 · Kızılyıldız–Trabzonspor (KL)",
    "zaman_tsi": "2026-12-17 09:00",
    "zaman_utc": "2026-12-17T06:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
    "not": "HAZIR md5 02ef7b40; Baran onayı bekliyor; Salah kafileye girerse paylaşma",

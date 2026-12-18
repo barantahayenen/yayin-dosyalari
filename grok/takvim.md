@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-17 10:52 TSİ
+Güncellendi: 2026-12-18 10:52 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -45,5 +45,5 @@ Güncellendi: 2026-12-17 10:52 TSİ
 | 2026-12-13 13:00 | sahabilim |  | GÜNÜN MAÇLARI #18 · 13 Ara | iptal |  |
 | 2026-12-14 09:00 | sahabilim |  | 032 · Gaziantep–Beşiktaş | iptal |  |
 | 2026-12-14 13:00 | sahabilim |  | GÜNÜN MAÇLARI #19 · 14 Ara | iptal |  |
-| 2026-12-17 09:00 | sahabilim |  | 033 · Kızılyıldız–Trabzonspor (KL) | planlandi |  |
+| 2026-12-17 09:00 | sahabilim |  | 033 · Kızılyıldız–Trabzonspor (KL) | iptal |  |
 | 2026-12-18 09:00 | sahabilim |  | 034 · Kasımpaşa–Fenerbahçe (ŞL 16. hafta) | planlandi |  |
