@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-18 11:16 TSİ",
+ "guncellendi": "2026-12-19 10:52 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -573,7 +573,7 @@
    "baslik": "034 · Kasımpaşa–Fenerbahçe (ŞL 16. hafta)",
    "zaman_tsi": "2026-12-18 09:00",
    "zaman_utc": "2026-12-18T06:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
    "not": "paylaşım Baran onayını bekliyor",
