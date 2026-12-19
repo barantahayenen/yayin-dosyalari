@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-19 10:52 TSİ",
+ "guncellendi": "2026-12-19 11:22 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -604,7 +604,9 @@
    "durum": "planlandi",
    "link": null,
    "medya": null,
-   "not": "paylaşım Baran onayını bekliyor; saat TFF teyidi"
+   "not": "HAZIR md5 e44f9bfb; Baran onayı bekliyor",
+   "mac_saati_tsi": "2026-12-20 19:00",
+   "mac_saati_utc": "2026-12-20T16:00:00Z"
   }
  ]
 }
