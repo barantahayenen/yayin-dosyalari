@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-19 11:22 TSİ",
+ "guncellendi": "2026-12-20 10:52 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -587,7 +587,7 @@
    "baslik": "035 · Galatasaray–Alanyaspor (ŞL 16. hafta)",
    "zaman_tsi": "2026-12-19 09:00",
    "zaman_utc": "2026-12-19T06:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
    "not": "HAZIR md5 dccecbac; Baran onayı bekliyor",
