@@ -1,4 +1,4 @@
-# Story paketi · 14 Kasım – 20 Aralık 2026 (tüm sayfalar)
+# Story paketi · 14 Kasım – 27 Aralık 2026 (tüm sayfalar)
 
 ## Grok için talimat
 - Her gün, o günün başlığı altındaki story'leri AYNI SAATTE (Baran'ın söylediği saat) paylaş. Başka günün story'sine dokunma.
@@ -595,3 +595,108 @@
 - @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-20/2026-12-20_onikinciadam_1.png · ÇIKARTMA: ANKET · SORU: Bugün kim kazanır? · ŞIKLAR: Beşiktaş / Berabere / Rizespor
 - @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-20/2026-12-20_onikinciadam_2.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
 - @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-20/2026-12-20_onikinciadam_3.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi forvetti? · ŞIKLAR: Amokachi / Nobre
+
+## Pazartesi 21 Aralık (2026-12-21)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi sol kanat? · ŞIKLAR: Kvaratskhelia / Leão
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi kaleciydi? · ŞIKLAR: Casillas / Kahn
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Premier Lig'in en iyi ön liberosu hangisi? · ŞIKLAR: Caicedo / Rice
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Cannavaro / Thuram
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_vexspor_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Robben / Sneijder
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: Real Madrid'in en etkili orta sahası hangisi? · ŞIKLAR: Bellingham / Valverde
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: Millî takımın en iyi frikikçisi hangisi? · ŞIKLAR: Güler / Can Kahveci
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Torres / Agüero
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_onikinciadam_1.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_onikinciadam_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha çok maç kazandırdı? · ŞIKLAR: Quaresma / Yalçın
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-21/2026-12-21_onikinciadam_3.png · ÇIKARTMA: SORU KUTUSU · SORU: 2026'da Beşiktaş'ın en güzel anı neydi?
+
+## Salı 22 Aralık (2026-12-22)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: İsveç'in en iyi golcüsü hangisi? · ŞIKLAR: Gyökeres / Isak
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: Arjantin'in en iyi 9 numarası hangisi? · ŞIKLAR: Batistuta / Crespo
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Liverpool'un orta sahasında hangisi? · ŞIKLAR: Szoboszlai / Mac Allister
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Henry / Ronaldinho
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_vexspor_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Hierro / Puyol
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: Bayern'in en iyi genci hangisi? · ŞIKLAR: Musiala / Olise
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi bek? · ŞIKLAR: Kadıoğlu / Hakimi
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Nedvěd / Zidane
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_onikinciadam_1.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_onikinciadam_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi golcüydü? · ŞIKLAR: Mansız / Kahveci
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-22/2026-12-22_onikinciadam_3.png · ÇIKARTMA: ANKET · SORU: Hangisi daha çok Beşiktaşlıydı? · ŞIKLAR: Toraman / Köybaşı
+
+## Çarşamba 23 Aralık (2026-12-23)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: Premier Lig'in en iyi stoperi hangisi? · ŞIKLAR: Saliba / Van Dijk
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi sağ kanat? · ŞIKLAR: Can Kahveci / Ünder
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi kanat? · ŞIKLAR: Garnacho / Rashford
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Shevchenko / Van Nistelrooy
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_vexspor_3.png · ÇIKARTMA: ANKET · SORU: Savaşçi Orta Saha rolü en çok kime yakışır? · ŞIKLAR: Gattuso / Vidal / Kanté / Keane
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: İskandinavya'nın en iyi golcüsü hangisi? · ŞIKLAR: Isak / Haaland
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha yetenekli? · ŞIKLAR: Altıntop / Güler
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Bale / Hazard
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_onikinciadam_1.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_onikinciadam_2.png · ÇIKARTMA: SORU KUTUSU · SORU: Kaç kaç biter?
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-23/2026-12-23_onikinciadam_3.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi orta sahaydı? · ŞIKLAR: Hutchinson / Guti
+
+## Perşembe 24 Aralık (2026-12-24)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi orta saha? · ŞIKLAR: Neves / Valverde
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: Tarihin en iyi sol beki hangisi? · ŞIKLAR: Roberto Carlos / Maldini
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Yeni neslin en iyi 10 numarası hangisi? · ŞIKLAR: Cherki / Wirtz
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Puyol / Cannavaro
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_vexspor_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Del Piero / Batistuta
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: Fransa'nın geleceği hangisi? · ŞIKLAR: Doué / Olise
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: Millî takımın en iyi beki hangisi? · ŞIKLAR: Müldür / Kadıoğlu
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Xavi / Busquets
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_onikinciadam_1.png · ÇIKARTMA: ANKET · SORU: Bu akşam kim kazanır? · ŞIKLAR: Beşiktaş / Eskişehirspor
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_onikinciadam_2.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-24/2026-12-24_onikinciadam_3.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi kaleci? · ŞIKLAR: Córdoba / Nübel
+
+## Cuma 25 Aralık (2026-12-25)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi sağ kanat? · ŞIKLAR: Yamal / Olise
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi pasördü? · ŞIKLAR: Pirlo / Iniesta
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi sol kanat? · ŞIKLAR: Leão / Vinícius
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Ronaldinho / Iniesta
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_vexspor_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Čech / Casillas
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: Barça'nın kanadında hangisi? · ŞIKLAR: Raphinha / Yamal
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: Millî takımın geleceği hangisi? · ŞIKLAR: Uzun / Güler
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Torres / Drogba
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_onikinciadam_1.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_onikinciadam_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha yetenekliydi? · ŞIKLAR: Talisca / Rafa Silva
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-25/2026-12-25_onikinciadam_3.png · ÇIKARTMA: SORU KUTUSU · SORU: 2026'nın en güzel Beşiktaş golü hangisiydi?
+
+## Cumartesi 26 Aralık (2026-12-26)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: Premier Lig'in en iyi 10 numarası hangisi? · ŞIKLAR: Ødegaard / Fernandes
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: Premier Lig'in en iyi golcüsü hangisi? · ŞIKLAR: Van Persie / Agüero
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Premier Lig'in en büyüğü hangisi? · ŞIKLAR: Salah / Henry
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Drogba / Van Persie
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_vexspor_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Carragher / Terry
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: Arsenal'in en önemlisi hangisi? · ŞIKLAR: Saka / Saliba
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: United'ın en iyi stoperi hangisi? · ŞIKLAR: Ferdinand / Vidić
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Gerrard / Vieira
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_onikinciadam_1.png · ÇIKARTMA: ANKET · SORU: 2026'nın Beşiktaş oyuncusu kim? · ŞIKLAR: Vlahović / Orkun / Černý / Nübel
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_onikinciadam_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha unutulmaz? · ŞIKLAR: Delgado / Quaresma
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-26/2026-12-26_onikinciadam_3.png · ÇIKARTMA: SORU KUTUSU · SORU: 2027'de Beşiktaş'tan ne bekliyorsun?
+
+## Pazar 27 Aralık (2026-12-27)
+
+- @sahabilim · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_sahabilim_1.png · ÇIKARTMA: ANKET · SORU: PSG'nin en iyi beki hangisi? · ŞIKLAR: Hakimi / Mendes
+- @sahabilim · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_sahabilim_2.png · ÇIKARTMA: ANKET · SORU: PSG'nin en iyi hücumcusu hangisi? · ŞIKLAR: Doué / Dembélé
+- @sahabilim · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_sahabilim_3.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🔥
+- @vexspor · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_vexspor_1.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi santrfor? · ŞIKLAR: Haaland / Gyökeres
+- @vexspor · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_vexspor_2.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Ronaldo / Ronaldinho
+- @vexspor · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_vexspor_3.png · ÇIKARTMA: ANKET · SORU: En iyi hâli kimin daha iyiydi? · ŞIKLAR: Nedvěd / Pirlo
+- @yaolsaydifutbol · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_yaolsaydifutbol_1.png · ÇIKARTMA: ANKET · SORU: PSG'nin en iyisi hangisi? · ŞIKLAR: Kvaratskhelia / Dembélé
+- @yaolsaydifutbol · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_yaolsaydifutbol_2.png · ÇIKARTMA: ANKET · SORU: Millî takımın en hızlısı hangisi? · ŞIKLAR: Kadıoğlu / Aktürkoğlu
+- @yaolsaydifutbol · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_yaolsaydifutbol_3.png · ÇIKARTMA: ANKET · SORU: Haaland United'da da bu kadar parlar mıydı? · ŞIKLAR: Parlardı / Dortmund doğruydu
+- @onikinnciadam · sıra 1 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_onikinciadam_1.png · ÇIKARTMA: EMOJİ KAYDIRICI · SORU: Bu maçı hatırlıyor musun? · EMOJİ: 🦅
+- @onikinnciadam · sıra 2 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_onikinciadam_2.png · ÇIKARTMA: ANKET · SORU: Hangisi daha iyi golcüydü? · ŞIKLAR: Tosun / Dursun
+- @onikinnciadam · sıra 3 · GÖRSEL: https://raw.githubusercontent.com/barantahayenen/yayin-dosyalari/main/grok/story/hafta-2026-11-14/2026-12-27/2026-12-27_onikinciadam_3.png · ÇIKARTMA: ANKET · SORU: Hangisi daha çok heyecan verdi? · ŞIKLAR: Amokachi / Mansız
