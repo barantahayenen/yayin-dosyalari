@@ -621,6 +621,18 @@
    "not": "HAZIR md5 46a62207; Baran onayı bekliyor; Salah kontrolü",
    "mac_saati_tsi": "2026-12-21 20:00",
    "mac_saati_utc": "2026-12-21T17:00:00Z"
+  },
+  {
+   "id": "sahabilim-038",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "038 · Fenerbahçe–Erzincanspor (Türkiye Kupası 5. tur)",
+   "zaman_tsi": "2026-12-22 09:00",
+   "zaman_utc": "2026-12-22T06:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor; saat/rakip TFF teyidi"
   }
  ]
 }

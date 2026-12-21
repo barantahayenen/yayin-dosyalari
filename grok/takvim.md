@@ -50,3 +50,4 @@ Güncellendi: 2026-12-21 10:53 TSİ
 | 2026-12-19 09:00 | sahabilim |  | 035 · Galatasaray–Alanyaspor (ŞL 16. hafta) | iptal |  |
 | 2026-12-20 09:00 | sahabilim |  | 036 · Beşiktaş–Rizespor (ŞL 16. hafta) | iptal |  |
 | 2026-12-21 09:00 | sahabilim |  | 037 · Trabzonspor–Kocaelispor (ŞL 16. hafta) | planlandi |  |
+| 2026-12-22 09:00 | sahabilim |  | 038 · Fenerbahçe–Erzincanspor (Türkiye Kupası 5. tur) | planlandi |  |
