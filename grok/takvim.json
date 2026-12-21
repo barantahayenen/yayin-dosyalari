@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-20 11:21 TSİ",
+ "guncellendi": "2026-12-21 10:53 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -601,7 +601,7 @@
    "baslik": "036 · Beşiktaş–Rizespor (ŞL 16. hafta)",
    "zaman_tsi": "2026-12-20 09:00",
    "zaman_utc": "2026-12-20T06:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
    "not": "HAZIR md5 e44f9bfb; Baran onayı bekliyor",
