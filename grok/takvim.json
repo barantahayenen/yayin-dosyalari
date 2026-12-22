@@ -635,6 +635,18 @@
    "not": "paylaşım Baran onayını bekliyor; Chobani Stadyumu (TFF)",
    "mac_saati_tsi": "2026-12-22 20:30",
    "mac_saati_utc": "2026-12-22T17:30:00Z"
+  },
+  {
+   "id": "sahabilim-039",
+   "hesap": "sahabilim",
+   "tur": "",
+   "baslik": "039 · Galatasaray–Muşspor (Türkiye Kupası 5. tur)",
+   "zaman_tsi": "2026-12-23 09:00",
+   "zaman_utc": "2026-12-23T06:00:00Z",
+   "durum": "planlandi",
+   "link": null,
+   "medya": null,
+   "not": "paylaşım Baran onayını bekliyor; saat/rakip TFF teyidi"
   }
  ]
 }
