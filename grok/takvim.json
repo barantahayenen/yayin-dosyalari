@@ -1,6 +1,6 @@
 {
  "aciklama": "Saha Bilim ve diğer sayfaların planlı Instagram paylaşımları. Grokbot okur. zaman_tsi = Türkiye saati; zaman_utc = ISO. durum: planlandi/paylasildi/iptal/ertelendi.",
- "guncellendi": "2026-12-22 11:40 TSİ",
+ "guncellendi": "2026-12-23 10:52 TSİ",
  "paylasimlar": [
   {
    "id": "sahabilim-gm-20261123",
@@ -629,7 +629,7 @@
    "baslik": "038 · Fenerbahçe–Erzincanspor (Türkiye Kupası 5. tur)",
    "zaman_tsi": "2026-12-22 09:00",
    "zaman_utc": "2026-12-22T06:00:00Z",
-   "durum": "planlandi",
+   "durum": "iptal",
    "link": null,
    "medya": null,
    "not": "paylaşım Baran onayını bekliyor; Chobani Stadyumu (TFF)",

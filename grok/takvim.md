@@ -1,6 +1,6 @@
 # Paylaşım takvimi (Grokbot okur)
 
-Güncellendi: 2026-12-22 11:40 TSİ
+Güncellendi: 2026-12-23 10:52 TSİ
 
 | Zaman (TSİ) | Hesap | Tür | Başlık | Durum | Link |
 |---|---|---|---|---|---|
@@ -50,5 +50,5 @@ Güncellendi: 2026-12-22 11:40 TSİ
 | 2026-12-19 09:00 | sahabilim |  | 035 · Galatasaray–Alanyaspor (ŞL 16. hafta) | iptal |  |
 | 2026-12-20 09:00 | sahabilim |  | 036 · Beşiktaş–Rizespor (ŞL 16. hafta) | iptal |  |
 | 2026-12-21 09:00 | sahabilim |  | 037 · Trabzonspor–Kocaelispor (ŞL 16. hafta) | iptal |  |
-| 2026-12-22 09:00 | sahabilim |  | 038 · Fenerbahçe–Erzincanspor (Türkiye Kupası 5. tur) | planlandi |  |
+| 2026-12-22 09:00 | sahabilim |  | 038 · Fenerbahçe–Erzincanspor (Türkiye Kupası 5. tur) | iptal |  |
 | 2026-12-23 09:00 | sahabilim |  | 039 · Galatasaray–Muşspor (Türkiye Kupası 5. tur) | planlandi |  |
