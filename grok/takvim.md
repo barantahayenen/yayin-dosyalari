@@ -53,4 +53,4 @@ Güncellendi: 2026-12-24 10:52 TSİ
 | 2026-12-22 09:00 | sahabilim |  | 038 · Fenerbahçe–Erzincanspor (Türkiye Kupası 5. tur) | iptal |  |
 | 2026-12-23 09:00 | sahabilim |  | 039 · Galatasaray–Muşspor (Türkiye Kupası 5. tur) | iptal |  |
 | 2026-12-24 09:00 | sahabilim |  | 040 · Trabzonspor–Sebatspor (Türkiye Kupası 5. tur) | iptal |  |
-| 2026-12-24 15:00 | sahabilim |  | 041 · Beşiktaş–Eskişehirspor (Türkiye Kupası 5. tur) | planlandi |  |
+| 2026-12-24 15:00 | sahabilim |  | 041 · Beşiktaş–Eskişehirspor (Türkiye Kupası 5. tur) | iptal |  |
